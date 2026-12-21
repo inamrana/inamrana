@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308">
-<title>@inamrana — Full-stack &amp; Android developer</title>
+<title>Inam Rana (@inamrana) — Full-stack &amp; Android developer</title>
 <defs>
 <radialGradient id="sky" cx="79%" cy="55%" r="62%"><stop stop-color="#274769"/><stop offset=".55" stop-color="#112138"/><stop offset="1" stop-color="#091322"/></radialGradient>
 <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff2b2"/><stop offset="1" stop-color="#ff7568"/></linearGradient>
@@ -52,7 +52,7 @@
 <path fill="none" d="M470 390 C650 186 708 288 845 296 S1040 107 1210 316 "/>
 </g>
 <g font-family="Arial, sans-serif">
-<text x="63" y="78" font-family="Consolas, monospace" font-size="24" letter-spacing="3" fill="#66e6d0">HELLO, WORLD</text>
-<text x="58" y="180" font-size="92" letter-spacing="-4" font-weight="bold" fill="#f7fbff">@inamrana</text>
+<text x="63" y="78" font-family="Consolas, monospace" font-size="24" letter-spacing="3" fill="#66e6d0">@inamrana</text>
+<text x="58" y="180" font-size="106" letter-spacing="-4" font-weight="bold" fill="#f7fbff">Inam Rana</text>
 <text x="64" y="242" font-size="36" fill="#c0d4e6">Full-stack &amp; Android developer</text>
 </g></g></svg>
