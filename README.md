@@ -4,20 +4,13 @@ I build Android apps and web tools for studying, running a shop, and staying con
 
 ## Featured projects
 
-**[AI PDF Assistant](https://github.com/inamrana/ai-pdf-assistant)** · Python, FAISS, Gemini
-
-Upload a PDF and ask a question in plain language. The app retrieves relevant passages and uses them to ground Gemini’s answer.
-
-**[FocusMatrix](https://github.com/inamrana/Focus-Matrix)** · Kotlin, Room, Firebase
-
-Put your phone face down to start a study timer. Pick it up and the app logs the interruption. Sessions save on the device and sync when you’re back online. [View screenshots →](https://github.com/inamrana/Focus-Matrix/tree/main/docs/screenshots)
-
-**[Hafiz POS](https://github.com/inamrana/hafiz-pos-system)** · Next.js, TypeScript
-
-Ring up sales, track stock, and see what customers owe. [Open live app →](https://hafiz-pos-system.vercel.app)
-
-**[Kinnect](https://github.com/inamrana/Kinnet-app)** · Kotlin, SQLite, PHP, MySQL
-
-A social app with voice and video calls. Actions taken offline queue up and sync when the connection returns.
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [**AI PDF Assistant**](https://github.com/inamrana/ai-pdf-assistant) | Ask questions about a PDF and get answers grounded in relevant passages. | Python, FAISS, Gemini |
+| [**BeautyHer**](https://github.com/inamrana/Beauty-Her) | Cross-platform beauty app. | React Native, Expo, TypeScript |
+| [**Hera**](https://github.com/inamrana/Hera---Manifestation-App) | Cross-platform manifestation app. | React Native, Expo, TypeScript |
+| [**FocusMatrix**](https://github.com/inamrana/Focus-Matrix) | Flip your phone face down to start a study timer. Sessions sync when you reconnect. [Screenshots](https://github.com/inamrana/Focus-Matrix/tree/main/docs/screenshots) | Kotlin, Room, Firebase |
+| [**Hafiz POS**](https://github.com/inamrana/hafiz-pos-system) | Ring up sales, track stock, and see what customers owe. [Live app](https://hafiz-pos-system.vercel.app) | Next.js, TypeScript |
+| [**Kinnect**](https://github.com/inamrana/Kinnet-app) | Make voice and video calls, with offline actions queued for syncing. | Kotlin, SQLite, PHP, MySQL |
 
 [Browse all repositories →](https://github.com/inamrana?tab=repositories)
